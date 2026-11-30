@@ -32,7 +32,7 @@ Explain results in the platform's own terms, using the person's own data whereve
 
 Older material may say **watch** or **healthy**. Those statuses are retired and now read as stable.
 
-**Coverage.** Separate from status: whether any guide targets the prompt. The admin shows "Has guide" or "No coverage" (a **gap**). A prompt can be stable and a gap at once.
+**Coverage.** Separate from status: whether a guide answers the prompt's customer intent. The admin shows "Has guide" or "No coverage" (a **gap**). A prompt can be stable and a gap at once.
 
 **Per engine, on one prompt** (from `get_prompt_detail`):
 

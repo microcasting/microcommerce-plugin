@@ -5,6 +5,7 @@ The Microcommerce connector and its skills, for working on your brand's visibili
 - **weekly-review**: what changed since the last cycle, and what to do next.
 - **triage-recommendations**: proposes a decision for each open recommendation and records only the ones you agree to.
 - **reading-the-reports**: explains the reports in plain language.
+- **catalog-attributes**: takes a store from the product attributes it holds today to reviewed, published brand, category and category attributes.
 
 You sign in with your Microcommerce admin login. MCP access must be turned on for your membership; ask your Microcommerce contact.
 

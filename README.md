@@ -6,6 +6,7 @@ The Microcommerce connector and its skills, for working on your brand's visibili
 - **triage-recommendations**: proposes a decision for each open recommendation and records only the ones you agree to.
 - **reading-the-reports**: explains the reports in plain language.
 - **catalog-attributes**: takes a store from the product attributes it holds today to reviewed, published brand, category and category attributes.
+- **widget-styles**: changes how the Microcommerce widgets look on your store, tried on a store page first and saved only when you say so.
 
 You sign in with your Microcommerce admin login. MCP access must be turned on for your membership; ask your Microcommerce contact.
 
